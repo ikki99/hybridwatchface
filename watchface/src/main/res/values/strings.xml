@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Hybrid · 夜航</string>
+    <string name="theme_label">配色</string>
+    <string name="theme_amber">夜航琥珀</string>
+    <string name="theme_polar">极地白</string>
+    <string name="theme_brass">墨绿黄铜</string>
+    <string name="theme_ocean">深海青</string>
+    <string name="slot_left">左侧数据</string>
+    <string name="slot_mid">中间数据</string>
+    <string name="slot_right">右侧数据</string>
+    <string name="slot_event">日程</string>
+</resources>
