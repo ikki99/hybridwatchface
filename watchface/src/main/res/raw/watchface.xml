@@ -11,6 +11,9 @@
       <ColorOption id="1" displayName="theme_polar" colors="#FFECEAE5 #FF1A1C1F #FF8A8C90 #FFE4572E #FFFFFFFF #FFD8D5CE"/>
       <ColorOption id="2" displayName="theme_brass" colors="#FF14231C #FFE9E2CC #FF7C8B80 #FFC9A24A #FF0D1813 #FF1D3128"/>
       <ColorOption id="3" displayName="theme_ocean" colors="#FF0B1A26 #FFE3EEF5 #FF6D8595 #FF3EC6E0 #FF07121B #FF13293A"/>
+      <ColorOption id="4" displayName="theme_sakura" colors="#FFFBF2F4 #FF2D1E24 #FF9B7E88 #FFE86B8C #FFFFFFFF #FFF2DCE2"/>
+      <ColorOption id="5" displayName="theme_lavender" colors="#FF1E192B #FFEBE5F5 #FF9387AD #FFB68DF2 #FF151120 #FF2E2642"/>
+      <ColorOption id="6" displayName="theme_rosegold" colors="#FF241A18 #FFF5E6E0 #FFA38982 #FFE0907A #FF1A1210 #FF382825"/>
     </ColorConfiguration>
   </UserConfigurations>
 
